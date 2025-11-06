@@ -68,15 +68,15 @@ void loop() {
     acc_pitch_input = pitch;
     acc_roll_input  = roll;
 
-    // Calculate the error between the desired angle and the current angle
+    // hitung error dengan sudut setpoint dan sudut sekarang
     int errorp = acc_pitch_input - gyro_pitch_input;
     int errorr = acc_roll_input - gyro_roll_input;
 
-    // Calculate the derivative of the error
+    // hitung derivative
     int d_errorp = errorp - prev_errorp;
     int d_errorr = errorr - prev_errorr;
 
-    // Store the current error as the previous error for the next iteration
+    // simpan hasil error
     prev_errorp = errorp;
     prev_errorr = errorr;
 
@@ -120,15 +120,15 @@ void loop() {
     acc_pitch_input = pitch;
     acc_roll_input  = roll;
 
-    // Calculate the error between the desired angle and the current angle
+    // hitung error dengan sudut setpoint dan sudut sekarang
     int errorp = acc_pitch_input - gyro_pitch_input;
     int errorr = acc_roll_input - gyro_roll_input;
 
-    // Calculate the derivative of the error
+    // hitung derivative
     int d_errorp = errorp - prev_errorp;
     int d_errorr = errorr - prev_errorr;
 
-    // Store the current error as the previous error for the next iteration
+      // simpan hasil error
     prev_errorp = errorp;
     prev_errorr = errorr;
 
@@ -147,4 +147,5 @@ void loop() {
 
   #endif
 }
+
 
